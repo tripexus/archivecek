@@ -1,4 +1,4 @@
-const CACHE_NAME = "barunky-knizni-archiv-v1";
+const CACHE_NAME = "barunky-knizni-archiv-v2";
 const STATIC_PREFIXES = ["/_next/static/", "/covers/", "/icon-"];
 
 self.addEventListener("install", () => {
